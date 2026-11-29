@@ -63,7 +63,9 @@ Keep the old site available for a few weeks in case anything was missed.
 
 ## Visitor numbers
 
-To see how many people use the site:
+**See the stats:** [mamoonkhan.goatcounter.com](https://mamoonkhan.goatcounter.com)
+
+To set up counting on a new account:
 
 1. Sign up at [goatcounter.com](https://www.goatcounter.com/signup) (free for non-profits). Choose a short code, like `issv`. Your stats will be at `issv.goatcounter.com`.
 2. In the editor, open **Contact, Links & PDFs** and enter the code in **Visitor counter code**. Save.
