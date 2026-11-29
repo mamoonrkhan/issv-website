@@ -61,6 +61,15 @@ Every change is saved in a history, so any mistake can be undone.
 
 Keep the old site available for a few weeks in case anything was missed.
 
+## Visitor numbers
+
+To see how many people use the site:
+
+1. Sign up at [goatcounter.com](https://www.goatcounter.com/signup) (free for non-profits). Choose a short code, like `issv`. Your stats will be at `issv.goatcounter.com`.
+2. In the editor, open **Contact, Links & PDFs** and enter the code in **Visitor counter code**. Save.
+
+Counting starts within a minute. The dashboard shows visits per page, where visitors came from, phone or computer, and how often each guide video was played. Clear the field to turn counting off.
+
 ## Who runs it
 
 - **The school owns the domain.** learnislam.org stays registered to the school and simply points here.
@@ -75,7 +84,8 @@ Keep the old site available for a few weeks in case anything was missed.
 
 ## Privacy and accessibility
 
-- **No tracking, no cookies, no ads.** Nothing a family types (like the tuition calculator) leaves their browser.
+- **No cookies, no ads, no personal data.** Nothing a family types (like the tuition calculator) leaves their browser.
+- **Visitor numbers, privately.** An optional counter ([GoatCounter](https://www.goatcounter.com), free for non-profits and open source) counts page views and video plays. It uses no cookies and doesn't store IP addresses or anything that identifies a person. It's off until it's set up (see [Visitor numbers](#visitor-numbers)).
 - **No photos of students.** The only photo is of the school building: [Greene Middle School sign](https://commons.wikimedia.org/wiki/File:Greene_middle_school_sign.jpg) by Ovinus Real, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Accessible.** Readable contrast, keyboard navigation, captions on every video, and descriptions for the campus map.
 - **Credits.** Parking rules come from Greene Middle School's "Getting to School" page, and the campus map is adapted from Greene's student map. Both are credited on the pages that use them.

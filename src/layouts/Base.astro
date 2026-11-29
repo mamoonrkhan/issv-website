@@ -19,6 +19,8 @@ interface Props {
 const { title, description = site.lead, current, index = true } = Astro.props;
 const fullTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
+// Privacy-friendly visitor counter (GoatCounter: no cookies, no personal data). Off unless a code is set.
+const counter = /^[a-z0-9-]{2,50}$/.test(site.analyticsCode ?? '') ? `https://${site.analyticsCode}.goatcounter.com/count` : '';
 
 // Top banner: the newest announcement flagged "banner" that hasn't expired yet.
 const iso = (d?: Date) => (d ? d.toISOString().slice(0, 10) : '');
@@ -43,6 +45,7 @@ const banner = (await getCollection('announcements'))
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
+  {counter && <script is:inline async data-goatcounter={counter} src="https://gc.zgo.at/count.js"></script>}
   <slot name="head" />
 </head>
 <body>

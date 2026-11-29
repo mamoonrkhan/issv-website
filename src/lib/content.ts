@@ -26,6 +26,8 @@ export interface Site {
   emailRegistration: string;
   emailSupport?: string;
   absenceFormUrl: string;
+  /** GoatCounter site code (the part before .goatcounter.com). Empty = no visitor counting. */
+  analyticsCode?: string;
   taxId: string;
   address?: string;
   donationUrl?: string;

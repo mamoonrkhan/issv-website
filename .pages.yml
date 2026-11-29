@@ -397,6 +397,7 @@ content:
       - { name: address, label: Street address (optional), type: string }
       - { name: hours, label: Hours, type: string }
       - { name: absenceFormUrl, label: Absence form link (Google Form), type: string }
+      - { name: analyticsCode, label: Visitor counter code (GoatCounter), type: string, description: "The name before .goatcounter.com, e.g. issv. Leave empty to turn visitor counting off." }
       - { name: donationUrl, label: Donation link (optional), type: string, description: "If empty, the Donate button opens an email instead." }
       - { name: volunteerSignupUrl, label: Volunteer sign-up link (optional), type: string }
       - { name: pdfCalendar, label: Calendar PDF, type: file, options: { media: pdfs } }
